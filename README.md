@@ -17,7 +17,7 @@
 <br> 16 - Armstrong number.
 <br> 17 - Prime number.
 <br> 18 - Spy number.
-<br> 18 - Reverse number. <br> 19. palindrome number
+<br> 19 - Reverse number. <br> 19. palindrome number
 <br> 19 - Fabounies series.
 <br> 22- Using array swap to numbers.
 <br> 21 - By using array print sum of two number.
