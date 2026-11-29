@@ -14,7 +14,7 @@
 <br> 13 - Swap two number without using third variable.
 <br> 14 - Check wheather is leap year or Not.
 <br> 15 - Print the grade of student.
-<br> 15 - Armstrong number.
+<br> 16 - Armstrong number.
 <br> 16 - Prime number.
 <br> 17 - Spy number.
 <br> 18 - Reverse number. <br> 19. palindrome number
