@@ -16,7 +16,7 @@
 <br> 15 - Print the grade of student.
 <br> 16 - Armstrong number.
 <br> 17 - Prime number.
-<br> 17 - Spy number.
+<br> 18 - Spy number.
 <br> 18 - Reverse number. <br> 19. palindrome number
 <br> 19 - Fabounies series.
 <br> 22- Using array swap to numbers.
