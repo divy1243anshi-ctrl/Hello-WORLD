@@ -21,7 +21,7 @@
 <br> 20 - Fabounies series.
 <br> 21 - Using array swap to numbers.
 <br> 22- By using array print sum of two number.
-<br> 22 - Print a matrix by using array.
+<br> 23 - Print a matrix by using array.
 <br> 24 - sum of two matrix.
 <br> 25 - Fabunious series.
 <br> 26 -serching program.
