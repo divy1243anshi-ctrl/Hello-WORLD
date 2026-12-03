@@ -24,7 +24,7 @@
 <br> 23 - Print a matrix by using array.
 <br> 24 - sum of two matrix.
 <br> 25 - Fabunious series.
-<br> 26 -serching program.
+<br> 26 - serching program.
 44print largest numbmer by using array.
 <br> 27 - Input array without no return type.
 <br> 28 - write a function declaration program.
