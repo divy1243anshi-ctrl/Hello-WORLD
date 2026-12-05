@@ -37,7 +37,7 @@
 <br> 35 - Return Type.
 <br> 36 - Linear sorting.
 <br> 37 - Make Program Using Pointer.
-<br> 35 - Print asending using pointer.
+<br> 38 - Print asending using pointer.
 <br> 36 - Pointer to Pointer.
 <br> 37 - Function with pointer.
 <br> 38 - structure with pointer.
