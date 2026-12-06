@@ -41,7 +41,7 @@
 <br> 39 - Pointer to Pointer.
 <br> 40 - Function with pointer.
 <br> 41 - structure with pointer.
-<br> 39 - Average and marks with structure.
+<br> 42 - Average and marks with structure.
 <br> 40 - Example of 1D Array.
 <br> 41 - Example of 2D Array.
 <br> 42 - Nestered Structure.
