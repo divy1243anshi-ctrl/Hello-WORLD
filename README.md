@@ -39,7 +39,7 @@
 <br> 37 - Make Program Using Pointer.
 <br> 38 - Print asending using pointer.
 <br> 39 - Pointer to Pointer.
-<br> 37 - Function with pointer.
+<br> 40 - Function with pointer.
 <br> 38 - structure with pointer.
 <br> 39 - Average and marks with structure.
 <br> 40 - Example of 1D Array.
