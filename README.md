@@ -31,7 +31,7 @@
 <br> 30 - Use of array print largest number.
 <br> 31 - Searching Program.
 <br> 32 - Sorting Program.
-<br> 32 - Bubble Sorting.
+<br> 33 - Bubble Sorting.
 <br> 33 - Searching Sorting.
 <br> 34 - Return Type No Return.
 <br> 35 - Return Type.
