@@ -32,7 +32,7 @@
 <br> 31 - Searching Program.
 <br> 32 - Sorting Program.
 <br> 33 - Bubble Sorting.
-<br> 33 - Searching Sorting.
+<br> 34 - Searching Sorting.
 <br> 34 - Return Type No Return.
 <br> 35 - Return Type.
 <br> 36 - Linear sorting.
