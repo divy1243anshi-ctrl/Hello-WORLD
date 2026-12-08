@@ -43,7 +43,7 @@
 <br> 41 - structure with pointer.
 <br> 42 - Average and marks with structure.
 <br> 43 - Example of 1D Array.
-<br> 41 - Example of 2D Array.
+<br> 44 - Example of 2D Array.
 <br> 42 - Nestered Structure.
 <br> 43 - File open in c.
 <br> 44 - Read file in c.
