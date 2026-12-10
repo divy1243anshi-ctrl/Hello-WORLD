@@ -38,7 +38,7 @@
 <br> 37 - Linear sorting.
 <br> 38 - Make Program Using Pointer.
 <br> 39 - Print asending using pointer.
-<br> 39 - Pointer to Pointer.
+<br> 40 - Pointer to Pointer.
 <br> 40 - Function with pointer.
 <br> 41 - structure with pointer.
 <br> 42 - Average and marks with structure.
