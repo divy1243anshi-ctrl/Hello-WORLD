@@ -40,7 +40,7 @@
 <br> 39 - Print asending using pointer.
 <br> 40 - Pointer to Pointer.
 <br> 41 - Function with pointer.
-<br> 41 - structure with pointer.
+<br> 42 - structure with pointer.
 <br> 42 - Average and marks with structure.
 <br> 43 - Example of 1D Array.
 <br> 44 - Example of 2D Array.
