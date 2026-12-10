@@ -34,7 +34,7 @@
 <br> 33 - Bubble Sorting.
 <br> 34 - Searching Sorting.
 <br> 35 - Return Type No Return.
-<br> 35 - Return Type.
+<br> 36 - Return Type.
 <br> 36 - Linear sorting.
 <br> 37 - Make Program Using Pointer.
 <br> 38 - Print asending using pointer.
