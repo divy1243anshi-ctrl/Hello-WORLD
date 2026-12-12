@@ -18,7 +18,7 @@
 <br> 17 - Prime number.
 <br> 18 - Spy number.
 <br> 19 - Reverse number. 
-<br> 19. palindrome number
+<br> 19. Palindrome number
 <br> 20 - Fabounies series.
 <br> 21 - Using array swap to numbers.
 <br> 22 - By using array print sum of two number.
