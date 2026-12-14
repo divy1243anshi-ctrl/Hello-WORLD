@@ -21,7 +21,7 @@
 <br> 20 - Palindrome number
 <br> 21 - Fabounies series.
 <br> 22 - Using array swap to numbers.
-<br> 22 - By using array print sum of two number.
+<br> 23 - By using array print sum of two number.
 <br> 23 - Print a matrix by using array.
 <br> 24 - Sum of two matrix.
 <br> 25 - Fabunious series.
