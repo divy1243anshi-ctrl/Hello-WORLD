@@ -28,7 +28,7 @@
 <br> 27 - Serching program.
 <br> 28 - Largest numbmer by using array.
 <br> 28 - Input array without no return type.
-<br> 29 - write a function declaration program.
+<br> 29 - Write a function declaration program.
 <br> 30 - Use of array print largest number.
 <br> 31 - Searching Program.
 <br> 32 - Sorting Program.
